@@ -1,1 +1,2 @@
-Welcome to the MIUI-8.0-XML-FINNISH wiki!
+# Tervetuloa MIUI 8 Suomikäännöksen Wikiin!
+***
