@@ -6,7 +6,7 @@ Nykyään Xiaomi lukitsee kaikkien uusien laitteidensa bootloaderin, eli et voi 
 ## 2. Täytä tilisi turvallisuustiedot
 Kirjaudu xiaomin foorumeille ja täytä tilisi puuttuvat turvallisuustiedot
 
-## 3. Pyydä lukituksen poistoa
+## 3. Pyydä lukituksen poistoa (unlock bootloader)
 Mene sivustolle [http://en.miui.com/unlock/](http://en.miui.com/unlock/) ja pyydä tilillesi lukituksen poistoa. Huomaa, että tämä pyyntö on tilikohtainen, ei laitekohtainen, eli tämän sinun täytyy tehdä vain kerran per käyttäjätili. Kun olet tämän tehnyt, ei sinun tarvitse tätä tehdä enää ikinä.
 ![Pyydä lukituksen poistoa](https://a.uguu.se/BQwJgl3dUK75_chrome_2017-06-11_17-08-36.png)  
 Kun pyydät lukituksen poistoa, ole rehellinen ja kerro miksi haluat poistaa lukituksen. Valehtelu tai copy+paste toiselta keskustelufoorumilta ei ole hyvä juttu ja pahimmassa tapauksessa Xiaomi saattaa jopa hylätä hakemuksesi.
