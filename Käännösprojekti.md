@@ -1,8 +1,10 @@
 # Työn alla
 * Cit.apk
 * MiuiVideo.apk
+* Whetstone.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
+* 
 
 # Valmiina olevat paketit
 * AntiSpam.apk
@@ -81,6 +83,7 @@
 * SmsExtra.apk
 * SoundRecorder.apk
 * Stk.apk
+* SYSOPT.apk
 * Tag.apk
 * Telecom.apk
 * TelephonyProvider.apk
