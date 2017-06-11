@@ -6,7 +6,7 @@ Ilmoituksessa sinun tulee antaa mahdollisimman tarkat tiedot, miten ja missä bu
 Esim:
 * Mi3 (Cancro)
 * Weekly 7.6.8
-* Selitys bugista + mahdollinen kuvakaappaus (kuva)
+* Selitys bugista + kuvakaappaus (kuva)
 
 Huomaa, että esimerkiksi Redmi Note 3 laitteita on kolme eri versiota:
 * Hennessy (Redmi Note 3)
