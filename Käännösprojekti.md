@@ -1,6 +1,8 @@
 # Työn alla
 * Cit.apk
 * MiuiVideo.apk
+* XiaomiAuthenticator.apk
+* YellowPage.apk
 
 # Valmiina olevat paketit
 * AntiSpam.apk
