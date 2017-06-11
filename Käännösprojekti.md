@@ -1,5 +1,6 @@
 # Työn alla
 * Cit.apk
+* MiuiVideo.apk
 
 # Valmiina olevat paketit
 * AntiSpam.apk
