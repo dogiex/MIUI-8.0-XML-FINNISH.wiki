@@ -49,7 +49,7 @@ Seuraa [tässä sivustolla](https://forum.xda-developers.com/showthread.php?t=25
 3. Jos laitteesi kysyy sallitaanko USB-debugging, valitse "OK".
 4. Ota Fastboot-mode ja/tai OEM-unlock käyttöön, mikäli on.
 5. Avaa tietokoneeltasi se kansio, johon tallensit twrp recovery tiedoston ja nimeä tiedosto uudelleen "twrp.img", jotta se on helpompi kirjoittaa.
-6. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoita tähän.  
+6. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoite tähän (esimerkissä käytetään PowerShelliä).  
 ![Valikko](https://goo.gl/Jtobpn)
 7. Testaa yhteyttä laitteellesi antamalla komento: adb devices  
 ![adb devices](https://goo.gl/DXD8oe)
