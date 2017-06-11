@@ -70,7 +70,8 @@ Seuraa [tässä sivustolla](https://forum.xda-developers.com/showthread.php?t=25
 19. Valitse TWRP Recoveryssä "Install" ja selaa sieltä 'sdcard' kansio, jossa tiedoston pitäisi olla. Klikkaa tiedostoa ja pyyhkäise sen jälkeen "Swipe to confirm Flash".
 20. Odota, kunnes asennus loppuu ja valitse "Wipe cache/dalvik" > "Swipe to Wipe" > "Reboot System".
 21. Valitse haluatko asentaa TWRP sovelluksen laitteellesi ja asennetaanko se järjestelmäsovelluksena, itse otan nämä valinnat pois ja valitse "Do not install" ja sen jälkeen "Reboot".
-22. Odota, että laite käynnistyy käyttöjärjestelmään ja se on siinä! 😄 
+22. Odota, että laite käynnistyy käyttöjärjestelmään. Tässä saattaa kestää jopa 20 minuuttia, joten ole kärsivällinen.
+23. Se on siinä! 😄 
 
 ## 8. Käyttöjärjestelmän päivittäminen
 Lataat vain uuden version Xiaomi.eu sivustolta ja siirrät sen laitteellesi. Avaat Päivittäjä-sovelluksen ja sovelluksen valikosta (oikea yläkulma) valitse päivityspaketti ja valitse lataamasi tiedosto ja asennus scripti hoitaa loput. Jos jostain syystä laite vain käynnistyy uudelleen käyttöjärjestelmään tai pelkästään TWRP recoveryyn eikä asennusta suoriteta automaattisesti, voit tehdä sen manuaalisesti noudattamalla yllämainittujen ohjeiden kohtien 18.-20. mukaisesti.
