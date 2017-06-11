@@ -4,7 +4,6 @@
 * Whetstone.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
-* 
 
 # Valmiina olevat paketit
 * AntiSpam.apk
