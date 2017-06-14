@@ -1,5 +1,6 @@
 # Työn alla
 * Cit.apk
+* EmergencyInfo.apk
 * MiuiVideo.apk
 * Whetstone.apk
 * XiaomiAuthenticator.apk
