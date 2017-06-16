@@ -1,4 +1,5 @@
 # Tässä ohjeet xiaomi.eu rommin asentamista varten
+### kuvat ei toimi tällä hetkellä, korjataan pikimmiten
 
 ## 1. Tee Xiaomi tili
 Nykyään Xiaomi lukitsee kaikkien uusien laitteidensa bootloaderin, eli et voi asentaa laitteelle custom rommia (esim. xiaomi.eu rommia) ilman, että avaat tämän lukituksen. Jotta voit avata lukituksen sinulla täytyy ensin olla xiaomille tili (Mi Account). Luo siis tili ensin osoitteessa [en.miui.com](http://en.miui.com).
