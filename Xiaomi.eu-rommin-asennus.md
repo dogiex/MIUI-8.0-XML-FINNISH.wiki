@@ -42,7 +42,7 @@ Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
 ## 6. Asenna ADB, Fastboot ja Ajurit
 Seuraa [tässä sivustolla](https://forum.xda-developers.com/showthread.php?t=2588979) olevia ohjeita.
 
-## 7. Asenna TWRP Recovery
+## 7. Asenna TWRP Recovery ja Xiaomi.eu rom
 1. Lataa tietokoneellesi official TWRP Recovery osoitteesta [https://twrp.me/](https://twrp.me/).  
 ![Cancro TWRP Recovery download](https://goo.gl/m4rxW1)
 2. Mene takaisin laitteesi asetuksiin: Settings > Additional settings > Developer options ja ota USB-vianetsintä (USB-debug) käyttöön.
