@@ -1,7 +1,6 @@
 # Työn alla
 * Cit.apk
 * EmergencyInfo.apk
-* MiuiVideo.apk
 * Whetstone.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
@@ -61,6 +60,7 @@
 * MiuiScanner.apk
 * MiuiScreenRecorder.apk
 * MiuiSystemUi.apk
+* MiuiVideo.apk
 * MiWallpaper.apk
 * Mms.apk
 * Music.apk
